@@ -1,0 +1,12 @@
+{
+  "name": "fetch-asset-details",
+  "version": "1.0.0",
+  "description": "Fetch order book details of an asset from Binance.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2"
+  }
+}
